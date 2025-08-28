@@ -10,7 +10,7 @@ find_package(Qt6 COMPONENTS Widgets REQUIRED)
 add_executable(hello_qt
     main.cpp
     SudokuGrid.cpp SudokuGrid.h
-    ConsoleGUI.cpp ConsoleGUI.h
+    SudokuGUI.cpp SudokuGUI.h
 )
 
 

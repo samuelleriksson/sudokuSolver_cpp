@@ -9,19 +9,19 @@
 /* Begin PBXAggregateTarget section */
 		03DCF3BAF7ECFBC603515087 /* hello_qt_autogen */ = {
 			isa = PBXAggregateTarget;
-			buildConfigurationList = 0D075BC8D69A4CB486983EB4 /* Build configuration list for PBXAggregateTarget "hello_qt_autogen" */;
+			buildConfigurationList = 5299436E97D94F2182E68E66 /* Build configuration list for PBXAggregateTarget "hello_qt_autogen" */;
 			buildPhases = (
 				4A9ECDA3FCCE8D06278F6D09 /* Generate CMakeFiles/hello_qt_autogen */,
 			);
 			dependencies = (
-				B346DE37909A462FA46A5B11 /* PBXTargetDependency */,
+				599BE50D59334A5BA8EE935A /* PBXTargetDependency */,
 			);
 			name = hello_qt_autogen;
 			productName = hello_qt_autogen;
 		};
 		409E7B3AEDB9D8DFEE31BEAB /* ZERO_CHECK */ = {
 			isa = PBXAggregateTarget;
-			buildConfigurationList = C667C361A0DA46D889E7B0C6 /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */;
+			buildConfigurationList = 0E5C418FE6A04BCAAC4C8A3D /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */;
 			buildPhases = (
 				8E699814946E486AB5D98E10 /* Generate CMakeFiles/ZERO_CHECK */,
 			);
@@ -32,13 +32,13 @@
 		};
 		72EC503CBA34CB3A6F63B867 /* ALL_BUILD */ = {
 			isa = PBXAggregateTarget;
-			buildConfigurationList = E485C549A3BE4D719339BB1B /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */;
+			buildConfigurationList = 9FEDEA624DCE483EA480E620 /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */;
 			buildPhases = (
 				924704CD941DFFFE4ECCAE2F /* Generate CMakeFiles/ALL_BUILD */,
 			);
 			dependencies = (
-				81A4F716DE5F4895B2C63E39 /* PBXTargetDependency */,
-				F39F59E5A88242B4B032EA8F /* PBXTargetDependency */,
+				F329268ED5D045C8BB1CA73B /* PBXTargetDependency */,
+				846240653DFB496CA4E30DF8 /* PBXTargetDependency */,
 			);
 			name = ALL_BUILD;
 			productName = ALL_BUILD;
@@ -46,42 +46,42 @@
 /* End PBXAggregateTarget section */
 
 /* Begin PBXBuildFile section */
-		208EDF3AF17F45609AD981DC /* /Users/samuel/Projects/sodoku_cpp/ConsoleGUI.h */ = {isa = PBXBuildFile; fileRef = 794E21D8E3CF4D2C8A5CFDE7 /* /Users/samuel/Projects/sodoku_cpp/ConsoleGUI.h */; };
-		3EC3E06E36224006AA5963CC /* /Users/samuel/Projects/sodoku_cpp/SudokuGrid.cpp */ = {isa = PBXBuildFile; fileRef = 8E1327B693E24165BA912D84 /* /Users/samuel/Projects/sodoku_cpp/SudokuGrid.cpp */; };
-		5F14C75D6C5E4EC58E087E0B /* /Users/samuel/Projects/sodoku_cpp/build/hello_qt_autogen/mocs_compilation.cpp */ = {isa = PBXBuildFile; fileRef = EC3D086BED09447E8CC38C53 /* /Users/samuel/Projects/sodoku_cpp/build/hello_qt_autogen/mocs_compilation.cpp */; };
-		66B95459A73D4E9595B16F1D /* /Users/samuel/Projects/sodoku_cpp/ConsoleGUI.cpp */ = {isa = PBXBuildFile; fileRef = 55858E3268634AE9ABB3B37C /* /Users/samuel/Projects/sodoku_cpp/ConsoleGUI.cpp */; };
-		6FA1EA0AA11F4ED8A2F67C46 /* /Users/samuel/Projects/sodoku_cpp/SudokuGrid.h */ = {isa = PBXBuildFile; fileRef = 62C243B549F14523A729E569 /* /Users/samuel/Projects/sodoku_cpp/SudokuGrid.h */; };
-		79E7F1E763D648C295051265 /* /opt/homebrew/opt/qt/lib/QtCore.framework */ = {isa = PBXBuildFile; fileRef = B13DF98B2B67459BB67EC72B /* /opt/homebrew/opt/qt/lib/QtCore.framework */; };
-		7CA4184921444057A7BF2D98 /* /opt/homebrew/opt/qt/lib/QtWidgets.framework */ = {isa = PBXBuildFile; fileRef = 65EA9457094D4A6A8B9AE59A /* /opt/homebrew/opt/qt/lib/QtWidgets.framework */; };
-		9731EE14F6084CA0A48C1E93 /* /opt/homebrew/opt/qt/lib/QtGui.framework */ = {isa = PBXBuildFile; fileRef = 258C4998986D4340BEFB69DE /* /opt/homebrew/opt/qt/lib/QtGui.framework */; };
-		9EDFD9C89BE444C9A7DA9E5D /* /Users/samuel/Projects/sodoku_cpp/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = 8B8492B65589446DABF1E308 /* /Users/samuel/Projects/sodoku_cpp/CMakeLists.txt */; };
-		9F5B1D2295A64112BF4F2557 /* /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/System/Library/Frameworks/AGL.framework */ = {isa = PBXBuildFile; fileRef = 0D34C83B12464F6891EAE887 /* /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/System/Library/Frameworks/AGL.framework */; };
-		B5725E80A1C64928901C58A7 /* /Users/samuel/Projects/sodoku_cpp/main.cpp */ = {isa = PBXBuildFile; fileRef = F6D65010050F451AA2FA0D87 /* /Users/samuel/Projects/sodoku_cpp/main.cpp */; };
+		085F1D73763648D9A24ACFB8 /* /Users/samuel/Projects/sodoku_cpp/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = 3990756069E7479BA8C58DF4 /* /Users/samuel/Projects/sodoku_cpp/CMakeLists.txt */; };
+		2555AB5F9AB44EDCA7EFFC76 /* /opt/homebrew/opt/qt/lib/QtWidgets.framework */ = {isa = PBXBuildFile; fileRef = 8D13F75E59FA45A586590B6C /* /opt/homebrew/opt/qt/lib/QtWidgets.framework */; };
+		2ACB81B591C44B42BE7DC722 /* /Users/samuel/Projects/sodoku_cpp/SudokuGUI.cpp */ = {isa = PBXBuildFile; fileRef = AAEC46DB54E048C89EBC00F3 /* /Users/samuel/Projects/sodoku_cpp/SudokuGUI.cpp */; };
+		460E72F4036E42439BA269B6 /* /Users/samuel/Projects/sodoku_cpp/build/hello_qt_autogen/mocs_compilation.cpp */ = {isa = PBXBuildFile; fileRef = 27236B08489242C798E6F11D /* /Users/samuel/Projects/sodoku_cpp/build/hello_qt_autogen/mocs_compilation.cpp */; };
+		581A7F51C314482CB96494A5 /* /Users/samuel/Projects/sodoku_cpp/SudokuGrid.cpp */ = {isa = PBXBuildFile; fileRef = 9F3A9365061D477CB1EAF6C6 /* /Users/samuel/Projects/sodoku_cpp/SudokuGrid.cpp */; };
+		6A55F41CC2234AD3A8EFDA78 /* /opt/homebrew/opt/qt/lib/QtGui.framework */ = {isa = PBXBuildFile; fileRef = 98D284C79C5E4DD593FDC655 /* /opt/homebrew/opt/qt/lib/QtGui.framework */; };
+		6AC83E9FFF2D46CE99C89E41 /* /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/System/Library/Frameworks/AGL.framework */ = {isa = PBXBuildFile; fileRef = 75D256A3085E45B69C1C1F27 /* /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/System/Library/Frameworks/AGL.framework */; };
+		B0E8C96808204CE3B100D7E4 /* /opt/homebrew/opt/qt/lib/QtCore.framework */ = {isa = PBXBuildFile; fileRef = 9FC38544F3EA41BDA39F2207 /* /opt/homebrew/opt/qt/lib/QtCore.framework */; };
+		C41A840EC7F14D84A3E0EFBD /* /Users/samuel/Projects/sodoku_cpp/SudokuGrid.h */ = {isa = PBXBuildFile; fileRef = 77D851D26B0F4F7E936A2704 /* /Users/samuel/Projects/sodoku_cpp/SudokuGrid.h */; };
+		E8D3D8960A984476BDF218A0 /* /Users/samuel/Projects/sodoku_cpp/SudokuGUI.h */ = {isa = PBXBuildFile; fileRef = 153F981BFF5D477C9F7A84A5 /* /Users/samuel/Projects/sodoku_cpp/SudokuGUI.h */; };
+		F627C0B6E815436F8CD9908F /* /Users/samuel/Projects/sodoku_cpp/main.cpp */ = {isa = PBXBuildFile; fileRef = 2E0EB3BD5B7E4588A33CC86A /* /Users/samuel/Projects/sodoku_cpp/main.cpp */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXBuildStyle section */
-		06821EC96D1047909F279BB7 /* Debug */ = {
-			isa = PBXBuildStyle;
-			buildSettings = {
-				COPY_PHASE_STRIP = NO;
-			};
-			name = Debug;
-		};
-		A33785FA7CCE4AB888D2AFD8 /* Release */ = {
+		3641AF7916A64FAC8FD63E8D /* Release */ = {
 			isa = PBXBuildStyle;
 			buildSettings = {
 				COPY_PHASE_STRIP = NO;
 			};
 			name = Release;
 		};
-		C0DE12ED3EA44BC2A3E59D04 /* RelWithDebInfo */ = {
+		4AFC0572D5D14DD986C42541 /* RelWithDebInfo */ = {
 			isa = PBXBuildStyle;
 			buildSettings = {
 				COPY_PHASE_STRIP = NO;
 			};
 			name = RelWithDebInfo;
 		};
-		DBD3B0F9BE814377BB2A493E /* MinSizeRel */ = {
+		A19CC0E21AC64E4F9783BACA /* Debug */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = Debug;
+		};
+		C65BF4C6EAF347AFB1DA68BF /* MinSizeRel */ = {
 			isa = PBXBuildStyle;
 			buildSettings = {
 				COPY_PHASE_STRIP = NO;
@@ -91,35 +91,35 @@
 /* End PBXBuildStyle section */
 
 /* Begin PBXContainerItemProxy section */
-		1658EB25F79A4A0E92E80EBD /* PBXContainerItemProxy */ = {
+		1DA0692A6A834D04B6B54FA5 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = A2C1C8E1590249888BBE90B6 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 409E7B3AEDB9D8DFEE31BEAB;
 			remoteInfo = ZERO_CHECK;
 		};
-		28559277B5E847F3B2504835 /* PBXContainerItemProxy */ = {
+		73322B06D3F84CC683606AFB /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = A2C1C8E1590249888BBE90B6 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 860E5DFF34C40C45AFAD8A5F;
 			remoteInfo = hello_qt;
 		};
-		33E68257E09A410898ADFA5E /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = A2C1C8E1590249888BBE90B6 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 03DCF3BAF7ECFBC603515087;
-			remoteInfo = hello_qt_autogen;
-		};
-		F340BC59992842ADBC5BDBA6 /* PBXContainerItemProxy */ = {
+		974FC4DDE14545409AAE5E19 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = A2C1C8E1590249888BBE90B6 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 409E7B3AEDB9D8DFEE31BEAB;
 			remoteInfo = ZERO_CHECK;
 		};
-		FCB1740952AA4867963ED4C6 /* PBXContainerItemProxy */ = {
+		BA4A9DABA44F4B96B01E6CB9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A2C1C8E1590249888BBE90B6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 03DCF3BAF7ECFBC603515087;
+			remoteInfo = hello_qt_autogen;
+		};
+		CB4C6267F7664819B4D51EBD /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = A2C1C8E1590249888BBE90B6 /* Project object */;
 			proxyType = 1;
@@ -129,24 +129,24 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		0D34C83B12464F6891EAE887 /* /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/System/Library/Frameworks/AGL.framework */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = wrapper.framework; name = AGL.framework; path = /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/System/Library/Frameworks/AGL.framework; sourceTree = "<absolute>"; };
-		258C4998986D4340BEFB69DE /* /opt/homebrew/opt/qt/lib/QtGui.framework */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = wrapper.framework; name = QtGui.framework; path = /opt/homebrew/opt/qt/lib/QtGui.framework; sourceTree = "<absolute>"; };
-		34A11946FF4D4C69947EF908 /* hello_qt */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; path = hello_qt; sourceTree = BUILT_PRODUCTS_DIR; };
-		55858E3268634AE9ABB3B37C /* /Users/samuel/Projects/sodoku_cpp/ConsoleGUI.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = ConsoleGUI.cpp; path = ConsoleGUI.cpp; sourceTree = SOURCE_ROOT; };
-		62C243B549F14523A729E569 /* /Users/samuel/Projects/sodoku_cpp/SudokuGrid.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = SudokuGrid.h; path = SudokuGrid.h; sourceTree = SOURCE_ROOT; };
-		65EA9457094D4A6A8B9AE59A /* /opt/homebrew/opt/qt/lib/QtWidgets.framework */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = wrapper.framework; name = QtWidgets.framework; path = /opt/homebrew/opt/qt/lib/QtWidgets.framework; sourceTree = "<absolute>"; };
-		794E21D8E3CF4D2C8A5CFDE7 /* /Users/samuel/Projects/sodoku_cpp/ConsoleGUI.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = ConsoleGUI.h; path = ConsoleGUI.h; sourceTree = SOURCE_ROOT; };
-		8B8492B65589446DABF1E308 /* /Users/samuel/Projects/sodoku_cpp/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
-		8E1327B693E24165BA912D84 /* /Users/samuel/Projects/sodoku_cpp/SudokuGrid.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = SudokuGrid.cpp; path = SudokuGrid.cpp; sourceTree = SOURCE_ROOT; };
-		B13DF98B2B67459BB67EC72B /* /opt/homebrew/opt/qt/lib/QtCore.framework */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = wrapper.framework; name = QtCore.framework; path = /opt/homebrew/opt/qt/lib/QtCore.framework; sourceTree = "<absolute>"; };
-		EC3D086BED09447E8CC38C53 /* /Users/samuel/Projects/sodoku_cpp/build/hello_qt_autogen/mocs_compilation.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = mocs_compilation.cpp; path = build/hello_qt_autogen/mocs_compilation.cpp; sourceTree = SOURCE_ROOT; };
-		F007757E79534ADA9415F1ED /* /Users/samuel/Projects/sodoku_cpp/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
-		F06A74CF3B834219A4705024 /* /Users/samuel/Projects/sodoku_cpp/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
-		F6D65010050F451AA2FA0D87 /* /Users/samuel/Projects/sodoku_cpp/main.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = main.cpp; path = main.cpp; sourceTree = SOURCE_ROOT; };
+		153F981BFF5D477C9F7A84A5 /* /Users/samuel/Projects/sodoku_cpp/SudokuGUI.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = SudokuGUI.h; path = SudokuGUI.h; sourceTree = SOURCE_ROOT; };
+		1B2358CCF1884EBF8036F83F /* hello_qt */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; path = hello_qt; sourceTree = BUILT_PRODUCTS_DIR; };
+		27236B08489242C798E6F11D /* /Users/samuel/Projects/sodoku_cpp/build/hello_qt_autogen/mocs_compilation.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = mocs_compilation.cpp; path = build/hello_qt_autogen/mocs_compilation.cpp; sourceTree = SOURCE_ROOT; };
+		2E0EB3BD5B7E4588A33CC86A /* /Users/samuel/Projects/sodoku_cpp/main.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = main.cpp; path = main.cpp; sourceTree = SOURCE_ROOT; };
+		3990756069E7479BA8C58DF4 /* /Users/samuel/Projects/sodoku_cpp/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		587CD6ED0C6E4C6EAF0AC822 /* /Users/samuel/Projects/sodoku_cpp/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		75D256A3085E45B69C1C1F27 /* /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/System/Library/Frameworks/AGL.framework */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = wrapper.framework; name = AGL.framework; path = /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/System/Library/Frameworks/AGL.framework; sourceTree = "<absolute>"; };
+		77D851D26B0F4F7E936A2704 /* /Users/samuel/Projects/sodoku_cpp/SudokuGrid.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = SudokuGrid.h; path = SudokuGrid.h; sourceTree = SOURCE_ROOT; };
+		8D13F75E59FA45A586590B6C /* /opt/homebrew/opt/qt/lib/QtWidgets.framework */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = wrapper.framework; name = QtWidgets.framework; path = /opt/homebrew/opt/qt/lib/QtWidgets.framework; sourceTree = "<absolute>"; };
+		98D284C79C5E4DD593FDC655 /* /opt/homebrew/opt/qt/lib/QtGui.framework */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = wrapper.framework; name = QtGui.framework; path = /opt/homebrew/opt/qt/lib/QtGui.framework; sourceTree = "<absolute>"; };
+		9F3A9365061D477CB1EAF6C6 /* /Users/samuel/Projects/sodoku_cpp/SudokuGrid.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = SudokuGrid.cpp; path = SudokuGrid.cpp; sourceTree = SOURCE_ROOT; };
+		9FC38544F3EA41BDA39F2207 /* /opt/homebrew/opt/qt/lib/QtCore.framework */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = wrapper.framework; name = QtCore.framework; path = /opt/homebrew/opt/qt/lib/QtCore.framework; sourceTree = "<absolute>"; };
+		AAEC46DB54E048C89EBC00F3 /* /Users/samuel/Projects/sodoku_cpp/SudokuGUI.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = SudokuGUI.cpp; path = SudokuGUI.cpp; sourceTree = SOURCE_ROOT; };
+		BD192047D083473CB295C370 /* /Users/samuel/Projects/sodoku_cpp/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		2FB74198F4B04EE587D68052 /* Frameworks */ = {
+		1546417379D2464D9EAE5D8F /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -156,104 +156,104 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		159E827014594A2C9F327B7E /* CMake Rules */ = {
+		0A0AF05AA0DE4CADA6652152 /* ALL_BUILD */ = {
 			isa = PBXGroup;
 			children = (
-			);
-			name = "CMake Rules";
-			sourceTree = "<group>";
-		};
-		217DDB36D375434DA27A826B /* hello_qt */ = {
-			isa = PBXGroup;
-			children = (
-				E459CC45BF2E42CC9F2B7B13 /* Source Files */,
-				796946E8EC024D7184EC1FE8 /* Header Files */,
-				8B8492B65589446DABF1E308 /* /Users/samuel/Projects/sodoku_cpp/CMakeLists.txt */,
-			);
-			name = hello_qt;
-			sourceTree = "<group>";
-		};
-		4C0DC6DF6A7A407489DDA033 = {
-			isa = PBXGroup;
-			children = (
-				217DDB36D375434DA27A826B /* hello_qt */,
-				6C0FD80EFE0645F482A3C359 /* hello_qt_autogen */,
-				521A522D20FD40A8BE014256 /* ALL_BUILD */,
-				E2849B6EFCF64361ADADFB80 /* Products */,
-				4E24D3C557894CA6861187FC /* Frameworks */,
-				C995B41EFFDD40C4B70F9921 /* Resources */,
-			);
-			sourceTree = "<group>";
-		};
-		4E24D3C557894CA6861187FC /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				65EA9457094D4A6A8B9AE59A /* /opt/homebrew/opt/qt/lib/QtWidgets.framework */,
-				258C4998986D4340BEFB69DE /* /opt/homebrew/opt/qt/lib/QtGui.framework */,
-				0D34C83B12464F6891EAE887 /* /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/System/Library/Frameworks/AGL.framework */,
-				B13DF98B2B67459BB67EC72B /* /opt/homebrew/opt/qt/lib/QtCore.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		521A522D20FD40A8BE014256 /* ALL_BUILD */ = {
-			isa = PBXGroup;
-			children = (
-				159E827014594A2C9F327B7E /* CMake Rules */,
-				F06A74CF3B834219A4705024 /* /Users/samuel/Projects/sodoku_cpp/CMakeLists.txt */,
+				E70FDB90C0924AEF948D5BC1 /* CMake Rules */,
+				BD192047D083473CB295C370 /* /Users/samuel/Projects/sodoku_cpp/CMakeLists.txt */,
 			);
 			name = ALL_BUILD;
 			sourceTree = "<group>";
 		};
-		6C0FD80EFE0645F482A3C359 /* hello_qt_autogen */ = {
+		0A11B2DC98F2415A832F8B27 /* Source Files */ = {
 			isa = PBXGroup;
 			children = (
-				A0C3EF40F873419FA9AC0D4E /* CMake Rules */,
-				F007757E79534ADA9415F1ED /* /Users/samuel/Projects/sodoku_cpp/CMakeLists.txt */,
+				AAEC46DB54E048C89EBC00F3 /* /Users/samuel/Projects/sodoku_cpp/SudokuGUI.cpp */,
+				9F3A9365061D477CB1EAF6C6 /* /Users/samuel/Projects/sodoku_cpp/SudokuGrid.cpp */,
+				27236B08489242C798E6F11D /* /Users/samuel/Projects/sodoku_cpp/build/hello_qt_autogen/mocs_compilation.cpp */,
+				2E0EB3BD5B7E4588A33CC86A /* /Users/samuel/Projects/sodoku_cpp/main.cpp */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		0D39478830D24CC9BFA6F93B = {
+			isa = PBXGroup;
+			children = (
+				3F72AA1180994C63AED14883 /* hello_qt */,
+				12678E288F7048D9B3E49697 /* hello_qt_autogen */,
+				0A0AF05AA0DE4CADA6652152 /* ALL_BUILD */,
+				B60EBCA77F074873BC52E4A2 /* Products */,
+				BEB1CE6327A04552B500C727 /* Frameworks */,
+				891BC162BDB34838B7162D01 /* Resources */,
+			);
+			sourceTree = "<group>";
+		};
+		12678E288F7048D9B3E49697 /* hello_qt_autogen */ = {
+			isa = PBXGroup;
+			children = (
+				19BCF80FDFA84EAE86EAC7A4 /* CMake Rules */,
+				587CD6ED0C6E4C6EAF0AC822 /* /Users/samuel/Projects/sodoku_cpp/CMakeLists.txt */,
 			);
 			name = hello_qt_autogen;
 			sourceTree = "<group>";
 		};
-		796946E8EC024D7184EC1FE8 /* Header Files */ = {
-			isa = PBXGroup;
-			children = (
-				794E21D8E3CF4D2C8A5CFDE7 /* /Users/samuel/Projects/sodoku_cpp/ConsoleGUI.h */,
-				62C243B549F14523A729E569 /* /Users/samuel/Projects/sodoku_cpp/SudokuGrid.h */,
-			);
-			name = "Header Files";
-			sourceTree = "<group>";
-		};
-		A0C3EF40F873419FA9AC0D4E /* CMake Rules */ = {
+		19BCF80FDFA84EAE86EAC7A4 /* CMake Rules */ = {
 			isa = PBXGroup;
 			children = (
 			);
 			name = "CMake Rules";
 			sourceTree = "<group>";
 		};
-		C995B41EFFDD40C4B70F9921 /* Resources */ = {
+		3F72AA1180994C63AED14883 /* hello_qt */ = {
+			isa = PBXGroup;
+			children = (
+				0A11B2DC98F2415A832F8B27 /* Source Files */,
+				9AC22E9A05A345B39BC720B7 /* Header Files */,
+				3990756069E7479BA8C58DF4 /* /Users/samuel/Projects/sodoku_cpp/CMakeLists.txt */,
+			);
+			name = hello_qt;
+			sourceTree = "<group>";
+		};
+		891BC162BDB34838B7162D01 /* Resources */ = {
 			isa = PBXGroup;
 			children = (
 			);
 			name = Resources;
 			sourceTree = "<group>";
 		};
-		E2849B6EFCF64361ADADFB80 /* Products */ = {
+		9AC22E9A05A345B39BC720B7 /* Header Files */ = {
 			isa = PBXGroup;
 			children = (
-				34A11946FF4D4C69947EF908 /* hello_qt */,
+				153F981BFF5D477C9F7A84A5 /* /Users/samuel/Projects/sodoku_cpp/SudokuGUI.h */,
+				77D851D26B0F4F7E936A2704 /* /Users/samuel/Projects/sodoku_cpp/SudokuGrid.h */,
+			);
+			name = "Header Files";
+			sourceTree = "<group>";
+		};
+		B60EBCA77F074873BC52E4A2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1B2358CCF1884EBF8036F83F /* hello_qt */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		E459CC45BF2E42CC9F2B7B13 /* Source Files */ = {
+		BEB1CE6327A04552B500C727 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				55858E3268634AE9ABB3B37C /* /Users/samuel/Projects/sodoku_cpp/ConsoleGUI.cpp */,
-				8E1327B693E24165BA912D84 /* /Users/samuel/Projects/sodoku_cpp/SudokuGrid.cpp */,
-				EC3D086BED09447E8CC38C53 /* /Users/samuel/Projects/sodoku_cpp/build/hello_qt_autogen/mocs_compilation.cpp */,
-				F6D65010050F451AA2FA0D87 /* /Users/samuel/Projects/sodoku_cpp/main.cpp */,
+				8D13F75E59FA45A586590B6C /* /opt/homebrew/opt/qt/lib/QtWidgets.framework */,
+				98D284C79C5E4DD593FDC655 /* /opt/homebrew/opt/qt/lib/QtGui.framework */,
+				75D256A3085E45B69C1C1F27 /* /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk/System/Library/Frameworks/AGL.framework */,
+				9FC38544F3EA41BDA39F2207 /* /opt/homebrew/opt/qt/lib/QtCore.framework */,
 			);
-			name = "Source Files";
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E70FDB90C0924AEF948D5BC1 /* CMake Rules */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = "CMake Rules";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -261,20 +261,20 @@
 /* Begin PBXNativeTarget section */
 		860E5DFF34C40C45AFAD8A5F /* hello_qt */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 27F78BA8047240E9A9383747 /* Build configuration list for PBXNativeTarget "hello_qt" */;
+			buildConfigurationList = 0D7FD60C3B4D4588B7BDD124 /* Build configuration list for PBXNativeTarget "hello_qt" */;
 			buildPhases = (
-				7458CC1EC8FB4C3C81FC23A7 /* Sources */,
-				2FB74198F4B04EE587D68052 /* Frameworks */,
+				DF72C41443E942C9B2DCD328 /* Sources */,
+				1546417379D2464D9EAE5D8F /* Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				4CE51C66BC514C5EB4FB6168 /* PBXTargetDependency */,
-				FC67ADEFC2F9450182113283 /* PBXTargetDependency */,
+				4C3749017CCB4A69BDEC8AA1 /* PBXTargetDependency */,
+				A2BF1CF88B9C48DAA8BC2E05 /* PBXTargetDependency */,
 			);
 			name = hello_qt;
 			productName = hello_qt;
-			productReference = 34A11946FF4D4C69947EF908 /* hello_qt */;
+			productReference = 1B2358CCF1884EBF8036F83F /* hello_qt */;
 			productType = "com.apple.product-type.tool";
 		};
 /* End PBXNativeTarget section */
@@ -286,18 +286,18 @@
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1640;
 			};
-			buildConfigurationList = 3034B12535AB4440A3E810B4 /* Build configuration list for PBXProject "hello_qt" */;
+			buildConfigurationList = B785121A2D1B4DE0A39ABE8D /* Build configuration list for PBXProject "hello_qt" */;
 			buildSettings = {
 			};
 			buildStyles = (
-				06821EC96D1047909F279BB7 /* Debug */,
-				A33785FA7CCE4AB888D2AFD8 /* Release */,
-				DBD3B0F9BE814377BB2A493E /* MinSizeRel */,
-				C0DE12ED3EA44BC2A3E59D04 /* RelWithDebInfo */,
+				A19CC0E21AC64E4F9783BACA /* Debug */,
+				3641AF7916A64FAC8FD63E8D /* Release */,
+				C65BF4C6EAF347AFB1DA68BF /* MinSizeRel */,
+				4AFC0572D5D14DD986C42541 /* RelWithDebInfo */,
 			);
 			compatibilityVersion = "Xcode 3.2";
 			hasScannedForEncodings = 0;
-			mainGroup = 4C0DC6DF6A7A407489DDA033;
+			mainGroup = 0D39478830D24CC9BFA6F93B;
 			projectDirPath = /Users/samuel/Projects/sodoku_cpp;
 			projectRoot = "";
 			targets = (
@@ -457,49 +457,49 @@ exit 0";
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		7458CC1EC8FB4C3C81FC23A7 /* Sources */ = {
+		DF72C41443E942C9B2DCD328 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				66B95459A73D4E9595B16F1D /* /Users/samuel/Projects/sodoku_cpp/ConsoleGUI.cpp */,
-				3EC3E06E36224006AA5963CC /* /Users/samuel/Projects/sodoku_cpp/SudokuGrid.cpp */,
-				5F14C75D6C5E4EC58E087E0B /* /Users/samuel/Projects/sodoku_cpp/build/hello_qt_autogen/mocs_compilation.cpp */,
-				B5725E80A1C64928901C58A7 /* /Users/samuel/Projects/sodoku_cpp/main.cpp */,
+				2ACB81B591C44B42BE7DC722 /* /Users/samuel/Projects/sodoku_cpp/SudokuGUI.cpp */,
+				581A7F51C314482CB96494A5 /* /Users/samuel/Projects/sodoku_cpp/SudokuGrid.cpp */,
+				460E72F4036E42439BA269B6 /* /Users/samuel/Projects/sodoku_cpp/build/hello_qt_autogen/mocs_compilation.cpp */,
+				F627C0B6E815436F8CD9908F /* /Users/samuel/Projects/sodoku_cpp/main.cpp */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		4CE51C66BC514C5EB4FB6168 /* PBXTargetDependency */ = {
+		4C3749017CCB4A69BDEC8AA1 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 03DCF3BAF7ECFBC603515087 /* hello_qt_autogen */;
-			targetProxy = 33E68257E09A410898ADFA5E /* PBXContainerItemProxy */;
+			targetProxy = BA4A9DABA44F4B96B01E6CB9 /* PBXContainerItemProxy */;
 		};
-		81A4F716DE5F4895B2C63E39 /* PBXTargetDependency */ = {
+		599BE50D59334A5BA8EE935A /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 409E7B3AEDB9D8DFEE31BEAB /* ZERO_CHECK */;
-			targetProxy = F340BC59992842ADBC5BDBA6 /* PBXContainerItemProxy */;
+			targetProxy = 974FC4DDE14545409AAE5E19 /* PBXContainerItemProxy */;
 		};
-		B346DE37909A462FA46A5B11 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 409E7B3AEDB9D8DFEE31BEAB /* ZERO_CHECK */;
-			targetProxy = 1658EB25F79A4A0E92E80EBD /* PBXContainerItemProxy */;
-		};
-		F39F59E5A88242B4B032EA8F /* PBXTargetDependency */ = {
+		846240653DFB496CA4E30DF8 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 860E5DFF34C40C45AFAD8A5F /* hello_qt */;
-			targetProxy = 28559277B5E847F3B2504835 /* PBXContainerItemProxy */;
+			targetProxy = 73322B06D3F84CC683606AFB /* PBXContainerItemProxy */;
 		};
-		FC67ADEFC2F9450182113283 /* PBXTargetDependency */ = {
+		A2BF1CF88B9C48DAA8BC2E05 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 409E7B3AEDB9D8DFEE31BEAB /* ZERO_CHECK */;
-			targetProxy = FCB1740952AA4867963ED4C6 /* PBXContainerItemProxy */;
+			targetProxy = CB4C6267F7664819B4D51EBD /* PBXContainerItemProxy */;
+		};
+		F329268ED5D045C8BB1CA73B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 409E7B3AEDB9D8DFEE31BEAB /* ZERO_CHECK */;
+			targetProxy = 1DA0692A6A834D04B6B54FA5 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		004F0513821D452E84C472BB /* RelWithDebInfo */ = {
+		075A518D5DA142ADBBDB4B76 /* RelWithDebInfo */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -521,7 +521,7 @@ exit 0";
 			};
 			name = RelWithDebInfo;
 		};
-		1961433C2025490FAD9EF648 /* RelWithDebInfo */ = {
+		138597B162914CCB9A39A905 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -536,14 +536,14 @@ exit 0";
 				ONLY_ACTIVE_ARCH = NO;
 				OTHER_LDFLAGS = ("","$(inherited)");
 				OTHER_REZFLAGS = "";
-				PRODUCT_NAME = ZERO_CHECK;
+				PRODUCT_NAME = ALL_BUILD;
 				SECTORDER_FLAGS = "";
 				USE_HEADERMAP = NO;
 				WARNING_CFLAGS = ("$(inherited)");
 			};
-			name = RelWithDebInfo;
+			name = Debug;
 		};
-		1C83B94401D14D8D8AC1A453 /* RelWithDebInfo */ = {
+		16C74398C37D466E8D032712 /* RelWithDebInfo */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -574,7 +574,39 @@ exit 0";
 			};
 			name = RelWithDebInfo;
 		};
-		30944577063F451295A04A8D /* MinSizeRel */ = {
+		30EF5E05F7C34EB09026F193 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				SDKROOT = "";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SYMROOT = /Users/samuel/Projects/sodoku_cpp/build/build;
+			};
+			name = RelWithDebInfo;
+		};
+		3BE9BC5E681346188B895CB6 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		445302B384A94F588A7D00E1 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -594,286 +626,9 @@ exit 0";
 				USE_HEADERMAP = NO;
 				WARNING_CFLAGS = ("$(inherited)");
 			};
-			name = MinSizeRel;
-		};
-		359CDECF3C34490A9F387BA6 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ARCHS = arm64;
-				COMBINE_HIDPI_IMAGES = YES;
-				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
-				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
-				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
-				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
-				INSTALL_PATH = "";
-				ONLY_ACTIVE_ARCH = NO;
-				OTHER_LDFLAGS = ("","$(inherited)");
-				OTHER_REZFLAGS = "";
-				PRODUCT_NAME = hello_qt_autogen;
-				SECTORDER_FLAGS = "";
-				USE_HEADERMAP = NO;
-				WARNING_CFLAGS = ("$(inherited)");
-			};
 			name = Release;
 		};
-		4081463B505748D582BE0983 /* MinSizeRel */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ARCHS = arm64;
-				COMBINE_HIDPI_IMAGES = YES;
-				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
-				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
-				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
-				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
-				INSTALL_PATH = "";
-				ONLY_ACTIVE_ARCH = NO;
-				OTHER_LDFLAGS = ("","$(inherited)");
-				OTHER_REZFLAGS = "";
-				PRODUCT_NAME = ALL_BUILD;
-				SECTORDER_FLAGS = "";
-				USE_HEADERMAP = NO;
-				WARNING_CFLAGS = ("$(inherited)");
-			};
-			name = MinSizeRel;
-		};
-		7B7830D1A11C42E5AF97C616 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ARCHS = arm64;
-				SDKROOT = "";
-				SWIFT_COMPILATION_MODE = wholemodule;
-				SYMROOT = /Users/samuel/Projects/sodoku_cpp/build/build;
-			};
-			name = Release;
-		};
-		86518D245C5D4ABAA0A754B8 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ARCHS = arm64;
-				COMBINE_HIDPI_IMAGES = YES;
-				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
-				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
-				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
-				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
-				INSTALL_PATH = "";
-				ONLY_ACTIVE_ARCH = NO;
-				OTHER_LDFLAGS = ("","$(inherited)");
-				OTHER_REZFLAGS = "";
-				PRODUCT_NAME = hello_qt_autogen;
-				SECTORDER_FLAGS = "";
-				USE_HEADERMAP = NO;
-				WARNING_CFLAGS = ("$(inherited)");
-			};
-			name = Debug;
-		};
-		9B6F148DC02942B3BE8D67DE /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ARCHS = arm64;
-				COMBINE_HIDPI_IMAGES = YES;
-				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
-				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
-				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
-				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
-				INSTALL_PATH = "";
-				ONLY_ACTIVE_ARCH = NO;
-				OTHER_LDFLAGS = ("","$(inherited)");
-				OTHER_REZFLAGS = "";
-				PRODUCT_NAME = ALL_BUILD;
-				SECTORDER_FLAGS = "";
-				USE_HEADERMAP = NO;
-				WARNING_CFLAGS = ("$(inherited)");
-			};
-			name = Release;
-		};
-		9E158A4D5D4140058C6CC69D /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ARCHS = arm64;
-				COMBINE_HIDPI_IMAGES = YES;
-				CONFIGURATION_BUILD_DIR = /Users/samuel/Projects/sodoku_cpp/build/Release;
-				EXECUTABLE_PREFIX = "";
-				EXECUTABLE_SUFFIX = "";
-				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
-				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
-				GCC_OPTIMIZATION_LEVEL = 3;
-				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",QT_WIDGETS_LIB,QT_CORE_LIB,QT_NO_DEBUG,QT_GUI_LIB,"$(inherited)");
-				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
-				HEADER_SEARCH_PATHS = (/Users/samuel/Projects/sodoku_cpp/build/hello_qt_autogen/include_Release,"$(inherited)");
-				INSTALL_PATH = "";
-				LD_RUNPATH_SEARCH_PATHS = (/opt/homebrew/opt/qt/lib,"$(inherited)");
-				ONLY_ACTIVE_ARCH = NO;
-				OTHER_CPLUSPLUSFLAGS = "    -DNDEBUG '-std=gnu++17' ";
-				OTHER_LDFLAGS = (" -Wl,-search_paths_first -Wl,-headerpad_max_install_names",/opt/homebrew/opt/qt/lib/QtWidgets.framework/Versions/A/QtWidgets,/opt/homebrew/opt/qt/lib/QtGui.framework/Versions/A/QtGui,"-framework AGL","-framework AppKit","-framework OpenGL","-framework ImageIO","-framework Metal",/opt/homebrew/opt/qt/lib/QtCore.framework/Versions/A/QtCore,"-framework IOKit","-framework DiskArbitration","-framework UniformTypeIdentifiers","$(inherited)");
-				OTHER_REZFLAGS = "";
-				PRODUCT_NAME = hello_qt;
-				SECTORDER_FLAGS = "";
-				SYSTEM_FRAMEWORK_SEARCH_PATHS = (/opt/homebrew/opt/qt/lib,"$(inherited)");
-				SYSTEM_HEADER_SEARCH_PATHS = (/opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers,/opt/homebrew/opt/qt/lib/QtCore.framework/Headers,"/opt/homebrew/opt/qt/share/qt/mkspecs/macx-clang",/opt/homebrew/opt/qt/include,/opt/homebrew/opt/qt/lib/QtGui.framework/Headers,"$(inherited)");
-				TARGET_TEMP_DIR = "/Users/samuel/Projects/sodoku_cpp/build/build/hello_qt.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
-				USE_HEADERMAP = NO;
-				WARNING_CFLAGS = ("$(inherited)");
-			};
-			name = Release;
-		};
-		A41AAE1D7778470A8BBF6567 /* MinSizeRel */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ARCHS = arm64;
-				COMBINE_HIDPI_IMAGES = YES;
-				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
-				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
-				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
-				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
-				INSTALL_PATH = "";
-				ONLY_ACTIVE_ARCH = NO;
-				OTHER_LDFLAGS = ("","$(inherited)");
-				OTHER_REZFLAGS = "";
-				PRODUCT_NAME = hello_qt_autogen;
-				SECTORDER_FLAGS = "";
-				USE_HEADERMAP = NO;
-				WARNING_CFLAGS = ("$(inherited)");
-			};
-			name = MinSizeRel;
-		};
-		B45A95608431450BB8471CE9 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ARCHS = arm64;
-				COMBINE_HIDPI_IMAGES = YES;
-				CONFIGURATION_BUILD_DIR = /Users/samuel/Projects/sodoku_cpp/build/Debug;
-				EXECUTABLE_PREFIX = "";
-				EXECUTABLE_SUFFIX = "";
-				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
-				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
-				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",QT_WIDGETS_LIB,QT_CORE_LIB,QT_GUI_LIB,"$(inherited)");
-				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
-				HEADER_SEARCH_PATHS = (/Users/samuel/Projects/sodoku_cpp/build/hello_qt_autogen/include_Debug,"$(inherited)");
-				INSTALL_PATH = "";
-				LD_RUNPATH_SEARCH_PATHS = (/opt/homebrew/opt/qt/lib,"$(inherited)");
-				ONLY_ACTIVE_ARCH = NO;
-				OTHER_CPLUSPLUSFLAGS = "   '-std=gnu++17' ";
-				OTHER_LDFLAGS = (" -Wl,-search_paths_first -Wl,-headerpad_max_install_names",/opt/homebrew/opt/qt/lib/QtWidgets.framework/Versions/A/QtWidgets,/opt/homebrew/opt/qt/lib/QtGui.framework/Versions/A/QtGui,"-framework AGL","-framework AppKit","-framework OpenGL","-framework ImageIO","-framework Metal",/opt/homebrew/opt/qt/lib/QtCore.framework/Versions/A/QtCore,"-framework IOKit","-framework DiskArbitration","-framework UniformTypeIdentifiers","$(inherited)");
-				OTHER_REZFLAGS = "";
-				PRODUCT_NAME = hello_qt;
-				SECTORDER_FLAGS = "";
-				SYSTEM_FRAMEWORK_SEARCH_PATHS = (/opt/homebrew/opt/qt/lib,"$(inherited)");
-				SYSTEM_HEADER_SEARCH_PATHS = (/opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers,/opt/homebrew/opt/qt/lib/QtCore.framework/Headers,"/opt/homebrew/opt/qt/share/qt/mkspecs/macx-clang",/opt/homebrew/opt/qt/include,/opt/homebrew/opt/qt/lib/QtGui.framework/Headers,"$(inherited)");
-				TARGET_TEMP_DIR = "/Users/samuel/Projects/sodoku_cpp/build/build/hello_qt.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
-				USE_HEADERMAP = NO;
-				WARNING_CFLAGS = ("$(inherited)");
-			};
-			name = Debug;
-		};
-		C6656916F6FF45A593F076EB /* RelWithDebInfo */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ARCHS = arm64;
-				COMBINE_HIDPI_IMAGES = YES;
-				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
-				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
-				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
-				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
-				INSTALL_PATH = "";
-				ONLY_ACTIVE_ARCH = NO;
-				OTHER_LDFLAGS = ("","$(inherited)");
-				OTHER_REZFLAGS = "";
-				PRODUCT_NAME = ALL_BUILD;
-				SECTORDER_FLAGS = "";
-				USE_HEADERMAP = NO;
-				WARNING_CFLAGS = ("$(inherited)");
-			};
-			name = RelWithDebInfo;
-		};
-		C94C794BA0BF4D67883B88F4 /* MinSizeRel */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ARCHS = arm64;
-				SDKROOT = "";
-				SWIFT_COMPILATION_MODE = wholemodule;
-				SYMROOT = /Users/samuel/Projects/sodoku_cpp/build/build;
-			};
-			name = MinSizeRel;
-		};
-		D5BB5F1D163B4B399C7432BF /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ARCHS = arm64;
-				COMBINE_HIDPI_IMAGES = YES;
-				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
-				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
-				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
-				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
-				INSTALL_PATH = "";
-				ONLY_ACTIVE_ARCH = NO;
-				OTHER_LDFLAGS = ("","$(inherited)");
-				OTHER_REZFLAGS = "";
-				PRODUCT_NAME = ALL_BUILD;
-				SECTORDER_FLAGS = "";
-				USE_HEADERMAP = NO;
-				WARNING_CFLAGS = ("$(inherited)");
-			};
-			name = Debug;
-		};
-		E65B159407444E07ACE4C5F5 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ARCHS = arm64;
-				COMBINE_HIDPI_IMAGES = YES;
-				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
-				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
-				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
-				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
-				INSTALL_PATH = "";
-				ONLY_ACTIVE_ARCH = NO;
-				OTHER_LDFLAGS = ("","$(inherited)");
-				OTHER_REZFLAGS = "";
-				PRODUCT_NAME = ZERO_CHECK;
-				SECTORDER_FLAGS = "";
-				USE_HEADERMAP = NO;
-				WARNING_CFLAGS = ("$(inherited)");
-			};
-			name = Debug;
-		};
-		E6C7F28F9FCD45FDA4DE326D /* RelWithDebInfo */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ARCHS = arm64;
-				SDKROOT = "";
-				SWIFT_COMPILATION_MODE = wholemodule;
-				SYMROOT = /Users/samuel/Projects/sodoku_cpp/build/build;
-			};
-			name = RelWithDebInfo;
-		};
-		EABD04A7334A407989D94E8D /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ARCHS = arm64;
-				SDKROOT = "";
-				SYMROOT = /Users/samuel/Projects/sodoku_cpp/build/build;
-			};
-			name = Debug;
-		};
-		F4630B47AA794C9DA3DD7C8F /* MinSizeRel */ = {
+		44B1A00C9AC34EA78C593239 /* MinSizeRel */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -904,7 +659,167 @@ exit 0";
 			};
 			name = MinSizeRel;
 		};
-		F9254CC53FA34E20AC21B0E8 /* Release */ = {
+		485D3309E0904F45A5CA0C48 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = hello_qt_autogen;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		4940D419AE8D4624BA8D1606 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		49662FE4B2034136B8A743C1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				SDKROOT = "";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SYMROOT = /Users/samuel/Projects/sodoku_cpp/build/build;
+			};
+			name = Release;
+		};
+		62BD5C0763C34BB9B9BD905A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = hello_qt_autogen;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		762FD63A37444644B0B49AA3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/samuel/Projects/sodoku_cpp/build/Release;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",QT_WIDGETS_LIB,QT_CORE_LIB,QT_NO_DEBUG,QT_GUI_LIB,"$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/samuel/Projects/sodoku_cpp/build/hello_qt_autogen/include_Release,"$(inherited)");
+				INSTALL_PATH = "";
+				LD_RUNPATH_SEARCH_PATHS = (/opt/homebrew/opt/qt/lib,"$(inherited)");
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CPLUSPLUSFLAGS = "    -DNDEBUG '-std=gnu++17' ";
+				OTHER_LDFLAGS = (" -Wl,-search_paths_first -Wl,-headerpad_max_install_names",/opt/homebrew/opt/qt/lib/QtWidgets.framework/Versions/A/QtWidgets,/opt/homebrew/opt/qt/lib/QtGui.framework/Versions/A/QtGui,"-framework AGL","-framework AppKit","-framework OpenGL","-framework ImageIO","-framework Metal",/opt/homebrew/opt/qt/lib/QtCore.framework/Versions/A/QtCore,"-framework IOKit","-framework DiskArbitration","-framework UniformTypeIdentifiers","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = hello_qt;
+				SECTORDER_FLAGS = "";
+				SYSTEM_FRAMEWORK_SEARCH_PATHS = (/opt/homebrew/opt/qt/lib,"$(inherited)");
+				SYSTEM_HEADER_SEARCH_PATHS = (/opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers,/opt/homebrew/opt/qt/lib/QtCore.framework/Headers,"/opt/homebrew/opt/qt/share/qt/mkspecs/macx-clang",/opt/homebrew/opt/qt/include,/opt/homebrew/opt/qt/lib/QtGui.framework/Headers,"$(inherited)");
+				TARGET_TEMP_DIR = "/Users/samuel/Projects/sodoku_cpp/build/build/hello_qt.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		8D399DB70C8B4B66B74885C6 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		951500905B1D4B0A881E4C89 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = hello_qt_autogen;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		B01CA1349371453AB33307BE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				SDKROOT = "";
+				SYMROOT = /Users/samuel/Projects/sodoku_cpp/build/build;
+			};
+			name = Debug;
+		};
+		C8AF12F969E14F399B770474 /* RelWithDebInfo */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -924,62 +839,147 @@ exit 0";
 				USE_HEADERMAP = NO;
 				WARNING_CFLAGS = ("$(inherited)");
 			};
-			name = Release;
+			name = RelWithDebInfo;
+		};
+		CD8387CECF594D9AA748B932 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		E6D918D1787B495A9B133F4F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/samuel/Projects/sodoku_cpp/build/Debug;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",QT_WIDGETS_LIB,QT_CORE_LIB,QT_GUI_LIB,"$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/samuel/Projects/sodoku_cpp/build/hello_qt_autogen/include_Debug,"$(inherited)");
+				INSTALL_PATH = "";
+				LD_RUNPATH_SEARCH_PATHS = (/opt/homebrew/opt/qt/lib,"$(inherited)");
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CPLUSPLUSFLAGS = "   '-std=gnu++17' ";
+				OTHER_LDFLAGS = (" -Wl,-search_paths_first -Wl,-headerpad_max_install_names",/opt/homebrew/opt/qt/lib/QtWidgets.framework/Versions/A/QtWidgets,/opt/homebrew/opt/qt/lib/QtGui.framework/Versions/A/QtGui,"-framework AGL","-framework AppKit","-framework OpenGL","-framework ImageIO","-framework Metal",/opt/homebrew/opt/qt/lib/QtCore.framework/Versions/A/QtCore,"-framework IOKit","-framework DiskArbitration","-framework UniformTypeIdentifiers","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = hello_qt;
+				SECTORDER_FLAGS = "";
+				SYSTEM_FRAMEWORK_SEARCH_PATHS = (/opt/homebrew/opt/qt/lib,"$(inherited)");
+				SYSTEM_HEADER_SEARCH_PATHS = (/opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers,/opt/homebrew/opt/qt/lib/QtCore.framework/Headers,"/opt/homebrew/opt/qt/share/qt/mkspecs/macx-clang",/opt/homebrew/opt/qt/include,/opt/homebrew/opt/qt/lib/QtGui.framework/Headers,"$(inherited)");
+				TARGET_TEMP_DIR = "/Users/samuel/Projects/sodoku_cpp/build/build/hello_qt.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		EA94128CB3DC4D639B3FA949 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				SDKROOT = "";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SYMROOT = /Users/samuel/Projects/sodoku_cpp/build/build;
+			};
+			name = MinSizeRel;
+		};
+		F77E184605B74F5C982EBC06 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		0D075BC8D69A4CB486983EB4 /* Build configuration list for PBXAggregateTarget "hello_qt_autogen" */ = {
+		0D7FD60C3B4D4588B7BDD124 /* Build configuration list for PBXNativeTarget "hello_qt" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				86518D245C5D4ABAA0A754B8 /* Debug */,
-				359CDECF3C34490A9F387BA6 /* Release */,
-				A41AAE1D7778470A8BBF6567 /* MinSizeRel */,
-				004F0513821D452E84C472BB /* RelWithDebInfo */,
+				E6D918D1787B495A9B133F4F /* Debug */,
+				762FD63A37444644B0B49AA3 /* Release */,
+				44B1A00C9AC34EA78C593239 /* MinSizeRel */,
+				16C74398C37D466E8D032712 /* RelWithDebInfo */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		27F78BA8047240E9A9383747 /* Build configuration list for PBXNativeTarget "hello_qt" */ = {
+		0E5C418FE6A04BCAAC4C8A3D /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				B45A95608431450BB8471CE9 /* Debug */,
-				9E158A4D5D4140058C6CC69D /* Release */,
-				F4630B47AA794C9DA3DD7C8F /* MinSizeRel */,
-				1C83B94401D14D8D8AC1A453 /* RelWithDebInfo */,
+				F77E184605B74F5C982EBC06 /* Debug */,
+				445302B384A94F588A7D00E1 /* Release */,
+				CD8387CECF594D9AA748B932 /* MinSizeRel */,
+				C8AF12F969E14F399B770474 /* RelWithDebInfo */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		3034B12535AB4440A3E810B4 /* Build configuration list for PBXProject "hello_qt" */ = {
+		5299436E97D94F2182E68E66 /* Build configuration list for PBXAggregateTarget "hello_qt_autogen" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				EABD04A7334A407989D94E8D /* Debug */,
-				7B7830D1A11C42E5AF97C616 /* Release */,
-				C94C794BA0BF4D67883B88F4 /* MinSizeRel */,
-				E6C7F28F9FCD45FDA4DE326D /* RelWithDebInfo */,
+				485D3309E0904F45A5CA0C48 /* Debug */,
+				62BD5C0763C34BB9B9BD905A /* Release */,
+				951500905B1D4B0A881E4C89 /* MinSizeRel */,
+				075A518D5DA142ADBBDB4B76 /* RelWithDebInfo */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		C667C361A0DA46D889E7B0C6 /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */ = {
+		9FEDEA624DCE483EA480E620 /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				E65B159407444E07ACE4C5F5 /* Debug */,
-				F9254CC53FA34E20AC21B0E8 /* Release */,
-				30944577063F451295A04A8D /* MinSizeRel */,
-				1961433C2025490FAD9EF648 /* RelWithDebInfo */,
+				138597B162914CCB9A39A905 /* Debug */,
+				4940D419AE8D4624BA8D1606 /* Release */,
+				3BE9BC5E681346188B895CB6 /* MinSizeRel */,
+				8D399DB70C8B4B66B74885C6 /* RelWithDebInfo */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		E485C549A3BE4D719339BB1B /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */ = {
+		B785121A2D1B4DE0A39ABE8D /* Build configuration list for PBXProject "hello_qt" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				D5BB5F1D163B4B399C7432BF /* Debug */,
-				9B6F148DC02942B3BE8D67DE /* Release */,
-				4081463B505748D582BE0983 /* MinSizeRel */,
-				C6656916F6FF45A593F076EB /* RelWithDebInfo */,
+				B01CA1349371453AB33307BE /* Debug */,
+				49662FE4B2034136B8A743C1 /* Release */,
+				EA94128CB3DC4D639B3FA949 /* MinSizeRel */,
+				30EF5E05F7C34EB09026F193 /* RelWithDebInfo */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
