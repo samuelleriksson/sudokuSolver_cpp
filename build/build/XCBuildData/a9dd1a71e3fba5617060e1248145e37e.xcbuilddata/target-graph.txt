@@ -1,0 +1,7 @@
+Target dependency graph (3 targets)
+Target 'hello_qt' in project 'hello_qt'
+➜ Explicit dependency on target 'hello_qt_autogen' in project 'hello_qt'
+➜ Explicit dependency on target 'ZERO_CHECK' in project 'hello_qt'
+Target 'hello_qt_autogen' in project 'hello_qt'
+➜ Explicit dependency on target 'ZERO_CHECK' in project 'hello_qt'
+Target 'ZERO_CHECK' in project 'hello_qt' (no dependencies)

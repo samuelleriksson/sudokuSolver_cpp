@@ -1,0 +1,4 @@
+/Users/samuel/Projects/sodoku_cpp/build/CMakeFiles/hello_qt.dir
+/Users/samuel/Projects/sodoku_cpp/build/CMakeFiles/hello_qt_autogen.dir
+/Users/samuel/Projects/sodoku_cpp/build/CMakeFiles/ALL_BUILD.dir
+/Users/samuel/Projects/sodoku_cpp/build/CMakeFiles/ZERO_CHECK.dir
