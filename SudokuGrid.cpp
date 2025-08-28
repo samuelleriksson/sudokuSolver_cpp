@@ -8,6 +8,7 @@
 #include "SudokuGrid.h"
 #include <iostream>
 
+#include <bitset>
 
 SudokuGrid::SudokuGrid() {
     for(int x=0;x<N;x++) {
@@ -15,6 +16,9 @@ SudokuGrid::SudokuGrid() {
             grid[x][y] = 0;
         }
     }
+    rowMask.fill(0);
+    colMask.fill(0);
+    boxMask.fill(0);
 }
 
 void SudokuGrid::print() const {
@@ -60,17 +64,21 @@ bool SudokuGrid::valueInCol(int x, int y, int value) const{
     }
     return false;
 }
+
 bool SudokuGrid::validValue(int x, int y, int value) const{
-    if(valueInArea(x, y, value)) return false;
-    if(valueInRow(x, y, value)) return false;
-    if(valueInCol(x, y, value)) return false;
-    return true;
+    
+    int bit = 1<<value;
+    int b = boxIndex(x, y);
+    
+    return !(boxMask[b]&bit)&&!(rowMask[y]&bit)&&!(colMask[x]&bit);
 }
 bool SudokuGrid::validSolution() const{
     for(int x=0;x<N;x++) {
         for(int y=0;y<N;y++) {
             if(grid[x][y]!=0)
-                if(!validValue(x, y, grid[x][y])) return false;
+                if(valueInCol(x, y, grid[x][y])||valueInRow(x, y, grid[x][y])||valueInArea(x, y, grid[x][y])){
+                    return false;
+                }
         }
     }
     return true;
@@ -90,9 +98,9 @@ bool SudokuGrid::solveRecursive() {
                                                
     for(int i = 1; i <= N; i++) {               //Since validSolution is made only the non-inputs has to be checked
         if(validValue(x, y, i)) {               //If value is OK, explore next cell
-            grid[x][y] = i;
+            setValueAt(x, y, i);
             if(solveRecursive()) return true;
-            grid[x][y] = 0;                             //No OK value is found. The cell is reset to 0
+            setValueAt(x, y, 0);                            //No OK value is found. The cell is reset to 0
         }
     }
     return false;
@@ -129,9 +137,33 @@ int SudokuGrid::findBestCell(int& bestX, int& bestY) const {
     return (minOptions == N+1) ? -1 : minOptions;
 }
 
+int SudokuGrid::boxIndex(int x, int y) const {
+    return (y / BOX) * BOX + (x / BOX);
+}
 
 
-void SudokuGrid::setValueAt(int x, int y, int value){grid[x][y]=value;}
+
+
+void SudokuGrid::setValueAt(int x, int y, int value){
+    int b = boxIndex(x, y);
+    
+    int old = grid[x][y];
+    
+    if(old != 0) {
+        boxMask[b] &= ~(1<<old);
+        rowMask[y] &= ~(1<<old);
+        colMask[x] &= ~(1<<old);
+    }
+    
+    grid[x][y]=value;
+    
+    if(value != 0) {
+        boxMask[b] |= (1<<value);
+        rowMask[y] |= (1<<value);
+        colMask[x] |= (1<<value);
+    }
+    
+}
 int SudokuGrid::getValueAt(int x, int y) const {return grid[x][y];}
 std::array<std::array<int,SudokuGrid::N>,SudokuGrid::N>& SudokuGrid::getGrid(){return grid;}
 const std::array<std::array<int,SudokuGrid::N>,SudokuGrid::N>& SudokuGrid::getGrid() const{return grid;}

@@ -23,8 +23,12 @@ public:
     bool solve();
     
 private:
-    bool solveRecursive();
+    std::array<int, N> rowMask{};
+    std::array<int, N> colMask{};
+    std::array<int, N> boxMask{};
     std::array<std::array<int,N>,N> grid{};
+    int boxIndex(int x, int y) const;
+    bool solveRecursive();
     bool valueInArea(int x, int y, int value) const;
     bool valueInRow(int x, int y, int value) const;
     bool valueInCol(int x, int y, int value) const;
